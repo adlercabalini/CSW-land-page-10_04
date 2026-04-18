@@ -3,47 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adler Cabalini - Desenvolvedor Web</title>
+    <title>Adler Cabalini - Portfólio</title>
     <link rel="stylesheet" href="./styles/style.css">
     <link rel="stylesheet" href="./styles/fonts.css">
     <link rel="stylesheet" href="./styles/media.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
-    <header>
-        <div id="title">
-            <h1><a href="./index.html">Adler Cabalini</a></h1>
-        </div>
+    <header id="topo">
+        <h1>Adler Cabalini Silva</h1>
         <nav>
             <ul>
-                <li><a href="./index.html" class="active">Início</a></li>
-                <li><a href="./sobre.html">Sobre</a></li>
-                <li><a href="./servicos.html">Serviços</a></li>
-                <li><a href="./contato.html" id="contato-btn">Contato</a></li>
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="contato.html">Contato</a></li>
             </ul>
         </nav>
     </header>
-    
-    <main class="main-layout">
-        <section class="content-section">
-            <h2>Bem-vindo ao meu espaço digital.</h2>
-            <p>Eu sou Adler Cabalini, um desenvolvedor web apaixonado por tecnologia e inovação. Este espaço foi criado para ser meu portfólio digital, onde você pode conhecer um pouco mais sobre minha jornada, minha visão de mundo e as soluções que eu crio.</p>
-            <p>Aqui, aprimoro minhas habilidades para transformar ideias em experiências web dinâmicas, intuitivas e eficientes. Sinta-se à vontade para explorar a navegação acima para conhecer meus projetos, os serviços que ofereço e, se tiver um projeto em mente ou alguma dúvida, entre em contato.</p>
-            
-            <div id="habilidades-secao">
-                <h3>Minhas Habilidades</h3>
-                <ul>
-                    <li>Desenvolvimento Front-end com HTML e CSS</li>
-                    <li>Design de interfaces (UI)</li>
-                    <li>Experiência do Usuário (UX)</li>
-                </ul>
-            </div>
+
+    <main>
+        <div class="profile-container">
+            <figure>
+                <img id="profile-pic" src="./components/images/WhatsApp Image 2025-09-26 at 20.32.27.jpeg" alt="Foto de perfil de Adler Cabalini">
+                <figcaption>Adler Cabalini - Supervisor e Estudante de TI</figcaption>
+            </figure>
+        </div>
+
+        <section>
+            <h2>Vida Académica e Profissional</h2>
+            <p>Atualmente a cursar <strong>Ciência da Computação na UVV</strong>. Concluí o ensino secundário no Centro Educacional Maranata em 2023.</p>
+            <p>Trabalho como <em>Supervisor de Expedição</em> na Ilha das Ferramentas, onde lidero processos logísticos e aplico tecnologia para otimizar operações de e-commerce.</p>
         </section>
-        
-        <figure class="profile-image-container">
-           <img id="profile-pic" src="./components/images/WhatsApp Image 2025-09-26 at 20.32.27.jpeg" alt="Foto de perfil de Adler Cabalini, sorrindo.">
-           <figcaption>Adler Cabalini</figcaption>
-        </figure>
+
+        <section>
+            <h2>Hobbies e Interesses</h2>
+            <p>Natural de Linhares-ES e residente em Vila Velha. Sou entusiasta de futebol, guitarra e adepto do <strong>Vasco da Gama</strong>.</p>
+            
+            <h3>Hino do Gigante da Colina</h3>
+            <audio controls>
+                <source src="./components/images/audio/hino_oficial_do_vasco_da_gama.mp3" type="audio/mpeg">
+                O seu navegador não suporta áudio.
+            </audio>
+
+            <h3>Vídeo de Referência</h3>
+            <iframe width="100%" height="315" src="https://www.youtube.com/embed/LHqRwGTP2qQ" frameborder="0" allowfullscreen></iframe>
+        </section>
+
+        <section>
+            <h2>O meu GitHub</h2>
+            <p>Acompanha os meus projetos e códigos académicos:</p>
+            <a href="https://github.com/teu-usuario" target="_blank">
+                <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="Logo GitHub" width="60">
+            </a>
+        </section>
+
+        <p style="text-align: center; margin-top: 40px;">
+            <a href="#topo">Voltar ao topo</a>
+        </p>
     </main>
+
+    <footer>
+        <p>&copy; 2026 - Adler Cabalini Silva</p>
+    </footer>
 </body>
 </html>
